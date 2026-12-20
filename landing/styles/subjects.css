@@ -31,10 +31,28 @@
   flex: 1;
 }
 
+.subject-image.award-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.subject-image .award-link {
+  display: block;
+  border: 0;
+}
+
 .subject-image img {
   width: 100%;
   height: auto;
   border-radius: 15px;
+}
+
+.subject-image img.award-logo {
+  display: block;
+  width: 250px;
+  max-width: 100%;
+  margin: 0 auto;
 }
 
 .single-column-section {
@@ -54,6 +72,10 @@
   .subject-container {
     flex-direction: column;
     gap: 20px;
+  }
+
+  .subject-image.award-image {
+    transform: translateX(12px);
   }
   
   .subject-image {
